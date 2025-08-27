@@ -1,16 +1,23 @@
-## Hi there 👋
+👋 Hi, I'm Rishi
 
-<!--
-**rishifrontenddev/rishifrontenddev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Frontend Developer | 🌐 Passionate about JavaScript & React | 🚀 On a journey to master modern web development
 
-Here are some ideas to get you started:
+🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔥 Learning & building projects with JavaScript, React & Next.js
+
+🧑‍💻 Focused on DOM, APIs, async/await, and state management
+
+🎯 Goal: Become a job-ready React + Frontend Developer
+
+🌱 Always improving my UI/UX and clean code practices
+
+🛠️ Tech Stack
+
+Languages: JavaScript (ES6+), HTML5, CSS3
+
+Frontend Libraries/Frameworks: React.js (learning), Next.js (upcoming)
+
+Concepts: DOM Manipulation, Fetch API, Async/Await, State Management
+
+Tools: Git, GitHub, VS Code, Chrome DevTools
